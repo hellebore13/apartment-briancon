@@ -1,7 +1,7 @@
 ---
 layout: home
-title: "Location appartement été à Briançon | Hellebore 13"
-description: "Location directe d'un appartement d'été à Briançon pour randonnée, vélo, tourisme alpin et télétravail. Jusqu'à 4 voyageurs, parking, WiFi, juillet à mi-septembre."
+title: "Le Nid Montagnard Briançon | Appartement 4 personnes près de Serre Chevalier"
+description: "Location directe du Nid Montagnard Briançon, appartement 4 voyageurs avec vue montagne, parking et WiFi à Villar-Saint-Pancrace, près de Briançon et Serre Chevalier."
 image: /assets/img/contact-bg.jpeg
 locale: fr
 translation_key: home

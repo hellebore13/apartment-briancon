@@ -17,9 +17,9 @@ remote_theme: raviriley/agency-jekyll-theme
 url    : "https://hellebore13.github.io" # the base hostname & protocol for your site, e.g. http://example.com
 baseurl: "/apartment-briancon" # the subpath of your site, e.g. /blog
 
-title      : Hellebore 13 - Briançon
+title      : Le Nid Montagnard Briançon
 email      : hellebore13@gmail.com #this is also the email contact forms will go to
-description: "Appartement d'été à Briançon pour randonnée, vélo, tourisme alpin et télétravail."
+description: "Le Nid Montagnard Briançon : appartement 4 voyageurs avec vue montagne, parking et WiFi à Villar-Saint-Pancrace, près de Briançon et Serre Chevalier."
 author     : Marielle Aymard
 social_image: "/assets/img/contact-bg.jpeg"
 taxesejour_code: HEV754HTP

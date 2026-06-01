@@ -10,7 +10,7 @@ sitemap: false
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="canonical" href="{{ '/fr/' | relative_url | prepend: site.url }}">
     <meta http-equiv="refresh" content="0; url={{ '/fr/' | relative_url }}">
-    <title>Location estivale d'appartement à Briançon</title>
+    <title>Le Nid Montagnard Briançon</title>
     <script>window.location.replace("{{ '/fr/' | relative_url }}");</script>
   </head>
   <body>

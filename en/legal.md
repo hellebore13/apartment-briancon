@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Legal & Privacy
-description: "Legal notice and privacy policy for the Hellebore 13 summer apartment rental website in Briançon."
+description: "Legal notice and privacy policy for the Le Nid Montagnard Briançon summer apartment rental website."
 locale: en-US
 translation_key: legal
 permalink: /en/legal
