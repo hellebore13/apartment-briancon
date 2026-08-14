@@ -14,14 +14,29 @@
 #theme: jekyll-agency
 remote_theme: raviriley/agency-jekyll-theme
 
-url    : "https://hellebore13.github.io" # the base hostname & protocol for your site, e.g. http://example.com
-baseurl: "/apartment-briancon" # the subpath of your site, e.g. /blog
+url    : "https://www.nidmontagnard-briancon.com" # the base hostname & protocol for your site
+baseurl: "" # served from the root of the custom domain
 
 title      : Le Nid Montagnard Briançon
 email      : hellebore13@gmail.com #this is also the email contact forms will go to
 description: "Le Nid Montagnard Briançon : appartement 4 voyageurs avec vue montagne, parking et WiFi à Villar-Saint-Pancrace, près de Briançon et Serre Chevalier."
 author     : Marielle Aymard
 social_image: "/assets/img/contact-bg.jpeg"
+airbnb_url: "https://www.airbnb.fr/rooms/1459879340911333934"
+property_identifier: "le-nid-montagnard-briancon"
+property_price_range: "EUR 80-85 per night"
+property_images:
+  - "/assets/img/livingroom_1.jpg"
+  - "/assets/img/diningroom_1.jpg"
+  - "/assets/img/kitchen_1.jpg"
+  - "/assets/img/bedroom1_1.jpg"
+  - "/assets/img/bedroom2_1.jpg"
+  - "/assets/img/bathroom_1.jpg"
+  - "/assets/img/house_1.jpg"
+  - "/assets/img/garden_1.jpg"
+search_verification:
+  google:
+  bing:
 taxesejour_code: HEV754HTP
 publisher_name: "Marielle Aymard"
 publisher_address: "35 rue Jean Bayle, 05100 Villard-Saint-Pancrace, France"
