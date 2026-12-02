@@ -21,7 +21,7 @@ No local setup required! GitHub Pages will automatically build your Jekyll site.
    - Click Save
 
 3. **Access your site:**
-   - Your site will be available at: `https://[your-username].github.io/apartment-briancon/`
+   - The site is live at: `https://www.nidmontagnard-briancon.com/` (custom domain, see `CNAME`)
    - It may take a few minutes for the initial build
 
 ### Customization
@@ -37,7 +37,7 @@ No local setup required! GitHub Pages will automatically build your Jekyll site.
 This site is configured for GitHub Pages deployment:
 1. Push to GitHub repository
 2. Enable GitHub Pages in repository settings
-3. Site will be available at: `https://[your-username].github.io/apartment-briancon/`
+3. The site is live at `https://www.nidmontagnard-briancon.com/`. The `CNAME` file sets the custom domain, DNS is managed in Cloudflare (DNS only), and `baseurl` in `_config.yml` stays empty.
 
 ## Features
 
