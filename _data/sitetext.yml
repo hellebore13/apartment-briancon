@@ -12,7 +12,7 @@
 en: &DEFAULT_EN
   header:
     title: Le Nid Montagnard Briançon
-    text: "Mountain-view apartment<br>for 4 guests"
+    text: "Mountain-view apartment for 4 guests"
     subtext: "Near Briançon and Serre Chevalier · July to mid-September"
     button: Explore
     buttonlink: "#services"
@@ -187,7 +187,7 @@ en-AU:
 fr: &DEFAULT_FR
   header:
     title: "Le Nid Montagnard Briançon"
-    text: "Appartement 4 personnes<br>avec vue montagne"
+    text: "Appartement 4 personnes avec vue montagne"
     subtext: "Près de Briançon et Serre Chevalier · juillet à mi-septembre"
     button: Voir les infos
     buttonlink: "#services"
