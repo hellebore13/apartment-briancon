@@ -7,7 +7,7 @@ translation_key: legal
 permalink: /fr/legal
 ---
 <div class="col-lg-12 text-center">
-  <h2 class="section-heading text-uppercase">Mentions légales & confidentialité</h2>
+  <h1 class="section-heading text-uppercase">Mentions légales & confidentialité</h1>
 </div>
 
 **INFORMATIONS LÉGALES**

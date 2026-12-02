@@ -52,7 +52,7 @@
   <div class="container">
     <div class="intro-text">
       {%- if text.header.title -%}
-      <div class="intro-lead-in">{{ text.header.title | markdownify }}</div>
+      <h1 class="intro-lead-in">{{ text.header.title | markdownify | remove: '<p>' | remove: '</p>' }}</h1>
       {%- endif -%}
       {%- if text.header.text -%}
       <div class="intro-heading text-uppercase">{{ text.header.text | markdownify }}</div>

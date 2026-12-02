@@ -1,0 +1,82 @@
+{% if page.translation_key == "home" %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LodgingBusiness",
+  "@id": {{ site.url | append: site.baseurl | append: "/#lodging" | jsonify }},
+  "identifier": {{ site.property_identifier | jsonify }},
+  "name": {{ site.title | jsonify }},
+  "description": {{ seo_description | strip_html | jsonify }},
+  "url": {{ canonical_url | jsonify }},
+  "mainEntityOfPage": {{ canonical_url | jsonify }},
+  "image": [
+    {% for property_image in site.property_images %}{{ property_image | relative_url | prepend: site.url | jsonify }}{% unless forloop.last %},{% endunless %}
+    {% endfor %}
+  ],
+  "email": {{ site.email | jsonify }},
+  "telephone": {{ site.publisher_phone | jsonify }},
+  "priceRange": {{ site.property_price_range | jsonify }},
+  "currenciesAccepted": "EUR",
+  "checkinTime": "16:00",
+  "checkoutTime": "10:00",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "35 rue Jean Bayle",
+    "postalCode": "05100",
+    "addressLocality": "Villar-Saint-Pancrace",
+    "addressRegion": "Provence-Alpes-Cote d'Azur",
+    "addressCountry": "FR"
+  },
+  "containsPlace": {
+    "@type": "Accommodation",
+    "additionalType": "Apartment",
+    "occupancy": {
+      "@type": "QuantitativeValue",
+      "value": 4
+    },
+    "floorSize": {
+      "@type": "QuantitativeValue",
+      "value": 45,
+      "unitCode": "MTK"
+    },
+    "numberOfBedrooms": 2,
+    "numberOfBathroomsTotal": 1,
+    "bed": [
+      {
+        "@type": "BedDetails",
+        "numberOfBeds": 1,
+        "typeOfBed": "Double"
+      },
+      {
+        "@type": "BedDetails",
+        "numberOfBeds": 2,
+        "typeOfBed": "Single"
+      }
+    ],
+    "amenityFeature": [
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "wifi",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "parking",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "kitchen",
+        "value": true
+      },
+      {
+        "@type": "LocationFeatureSpecification",
+        "name": "bedLinen",
+        "value": true
+      }
+    ]
+  },
+  "sameAs": [{{ site.airbnb_url | jsonify }}]
+}
+</script>
+{% endif %}
