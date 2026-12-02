@@ -12,7 +12,8 @@
 en: &DEFAULT_EN
   header:
     title: Le Nid Montagnard Briançon
-    text: Mountain-view apartment for 4 near Briançon and Serre Chevalier
+    text: "Mountain-view apartment<br>for 4 guests"
+    subtext: "Near Briançon and Serre Chevalier · July to mid-September"
     button: Explore
     buttonlink: "#services"
 
@@ -79,7 +80,12 @@ en: &DEFAULT_EN
   about:
     title: "About the Apartment"
     text: "A compact summer base in the Alps"
-    body: "Le Nid Montagnard Briançon is a 45 m2 apartment sleeping up to 4 guests across 2 bedrooms, set up for summer hiking, cycling, general Alpine tourism, and remote-work stays. It includes parking for one car, high-speed WiFi, a compact kitchen, mountain views, towels, and bed linen. Briançon old town is about 3 km away, and Briançon train station is about 2 km away. The apartment is available in July, August, and the first half of September, with a 3-night minimum stay. Indicative rate: 80-85 EUR per night. Check-in is from 16:00 and check-out is until 10:00. Discounts for longer stays can be discussed."
+    body: |
+      Le Nid Montagnard is a 45 m² apartment for 4 guests, with 2 bedrooms and a view of the mountains.
+
+      It is a calm base for the summer: hiking, cycling, a visit to the Vauban old town, or remote work. Briançon old town is about 3 km away, and the train station is about 2 km away.
+
+      Parking, high-speed WiFi, bed linen and towels are included. Rates and dates are in the booking information above.
     local_title: "Summer stays around Briançon"
     local_body: "The apartment is a practical base for hiking near Briançon, cycling classic Alpine roads and cols, visiting the Vauban old town, and exploring summer destinations such as the Clarée valley, the Écrins area, Serre Chevalier, and Villard-Saint-Pancrace."
     section: about
@@ -181,7 +187,8 @@ en-AU:
 fr: &DEFAULT_FR
   header:
     title: "Le Nid Montagnard Briançon"
-    text: Appartement 4 personnes avec vue montagne, près de Briançon et Serre Chevalier
+    text: "Appartement 4 personnes<br>avec vue montagne"
+    subtext: "Près de Briançon et Serre Chevalier · juillet à mi-septembre"
     button: Voir les infos
     buttonlink: "#services"
 
@@ -245,7 +252,12 @@ fr: &DEFAULT_FR
   about:
     title: "À propos de l'appartement"
     text: "Une base compacte pour l'été dans les Alpes"
-    body: "Le Nid Montagnard Briançon est un appartement de 45 m2 qui accueille jusqu'à 4 voyageurs dans 2 chambres et convient aux séjours d'été pour la randonnée, le vélo, le tourisme alpin et le télétravail. Il comprend une place de parking, le WiFi haut débit, une cuisine compacte, une vue sur les montagnes, les serviettes et les draps. La vieille ville de Briançon est à environ 3 km et la gare de Briançon à environ 2 km. L'appartement est disponible en juillet, août et pendant la première quinzaine de septembre, avec un séjour minimum de 3 nuits. Tarif indicatif : 80-85 EUR par nuit. L'arrivée se fait à partir de 16h00 et le départ jusqu'à 10h00. Des réductions pour les séjours plus longs peuvent être discutées."
+    body: |
+      Le Nid Montagnard est un appartement de 45 m² pour 4 voyageurs, avec 2 chambres et une vue sur les montagnes.
+
+      C’est une base calme pour l’été : randonnée, vélo, visite de la Cité Vauban ou télétravail. La vieille ville de Briançon est à environ 3 km, la gare à environ 2 km.
+
+      Parking, WiFi haut débit, draps et serviettes sont inclus. Les tarifs et les dates sont dans les informations de réservation ci-dessus.
     local_title: "Séjour d'été autour de Briançon"
     local_body: "L'appartement est une base pratique pour la randonnée à Briançon, les itinéraires vélo et les cols alpins, la visite de la Cité Vauban, ainsi que les sorties d'été vers la vallée de la Clarée, les Écrins, Serre Chevalier et Villard-Saint-Pancrace."
     section: about

@@ -13,7 +13,7 @@ fr_subtitle: Chambre mansardée avec velux
 fr_alt: Chambre principale
 fr_caption:
   title: Chambre principale
-  subtitle: Lumiere naturelle
+  subtitle: Lumière naturelle
 fr_content: |
   Dormez paisiblement dans cette chambre mansardée avec boiseries alpines. Le velux apporte de la lumière naturelle et une ambiance agréable, tandis que le lit double assure une nuit confortable.
 
