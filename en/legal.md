@@ -12,7 +12,7 @@ permalink: /en/legal
 
 **LEGAL INFORMATION**
 
-This website presents a furnished summer apartment rental in Briancon and allows visitors to send booking inquiries directly to the owner.
+This website presents a furnished summer apartment rental in Briançon and allows visitors to send booking inquiries directly to the owner.
 
 - Publisher: Private owner
 - Publisher legal name: {{ site.publisher_name }}

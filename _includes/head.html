@@ -89,6 +89,23 @@
       color: rgba(255,255,255,.45);
       padding: .5rem .15rem;
     }
+    /* Keep the full menu, with the EN | FR switch, on one line at desktop widths. */
+    @media (min-width: 992px) {
+      #mainNav .navbar-nav .nav-item .nav-link {
+        padding: 1.1em .75em !important;
+        white-space: nowrap;
+      }
+    }
+    @media (min-width: 992px) and (max-width: 1199.98px) {
+      #mainNav .navbar-nav .nav-item .nav-link {
+        padding: 1.1em .55em !important;
+        font-size: 80%;
+        letter-spacing: .5px;
+      }
+      #mainNav .navbar-brand {
+        font-size: 1.4em;
+      }
+    }
     section#contact {
       background-image:
         linear-gradient(rgba(33, 37, 41, 0.58), rgba(33, 37, 41, 0.72)),
