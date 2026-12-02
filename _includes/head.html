@@ -153,6 +153,12 @@
     header.masthead .intro-text .intro-heading p {
       margin: 0;
     }
+    /* Balanced line breaks, so a narrow screen does not leave one word alone on the last line. */
+    header.masthead .intro-lead-in,
+    header.masthead .intro-heading,
+    header.masthead .intro-subtext {
+      text-wrap: balance;
+    }
     header.masthead .intro-subtext {
       color: rgba(255, 255, 255, .92);
       font-family: Montserrat, sans-serif;
