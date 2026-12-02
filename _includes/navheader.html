@@ -57,6 +57,9 @@
       {%- if text.header.text -%}
       <div class="intro-heading text-uppercase">{{ text.header.text | markdownify }}</div>
       {%- endif -%}
+      {%- if text.header.subtext -%}
+      <p class="intro-subtext">{{ text.header.subtext }}</p>
+      {%- endif -%}
       {%- if text.header.button -%}
       <a class="btn btn-primary btn-xl text-uppercase js-scroll-trigger" href="{{ text.header.buttonlink }}">{{ text.header.button }}</a>
       {%- endif -%}
