@@ -26,7 +26,6 @@ This website presents a furnished summer apartment rental in Briançon and allow
 - Hosting provider: GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States
 - Taxe de sejour accommodation code: {{ site.taxesejour_code }}
 - Taxe de sejour amount/rate: {{ site.taxesejour_amount }}
-- Meuble de tourisme registration number: {{ site.meuble_registration_number }}
 - Listing status: {{ site.listing_status }}
 - Energy performance information: {{ site.energy_performance }}
 

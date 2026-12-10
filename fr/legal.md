@@ -26,7 +26,6 @@ Ce site présente un appartement meublé de vacances à Briançon et permet aux 
 - Hébergeur : GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis
 - Code hébergement taxe de séjour : {{ site.taxesejour_code }}
 - Montant/taux de taxe de séjour : {{ site.taxesejour_amount_fr }}
-- Numéro d'enregistrement du meublé de tourisme : {{ site.meuble_registration_number_fr }}
 - Statut de l'annonce : {{ site.listing_status }}
 - Information de performance énergétique : {{ site.energy_performance_fr }}
 
